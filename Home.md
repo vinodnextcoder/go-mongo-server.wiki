@@ -3,7 +3,7 @@
 
 # To run http server
 
-cd simple-http-server
+
 
 ```
 for gin
